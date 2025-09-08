@@ -1,0 +1,5 @@
+{
+  "name": "thisjermaineweb",
+  "description": "A hotel booking and recommender system powered by Gemini. Discover personalized hotel recommendations, explore detailed listings, and simulate the booking process with an AI-driven interface. Features include advanced search filters, data analysis for recommendations, and a visually rich user experience.",
+  "requestFramePermissions": []
+}
